@@ -1,0 +1,6 @@
+file2
+
+m02 one line 
+m02 two lines
+m03 new line after applying stash
+m03 three lines
