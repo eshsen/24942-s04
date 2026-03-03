@@ -3,6 +3,7 @@ file1
 m01 first line
 m02 new line between second and third from stash
 m01 second line
+m04 before commit after stash apply
 m02 bugfix
 m01 third line
 m02 new endline from stash
