@@ -7,3 +7,4 @@ m04 before commit after stash apply
 m02 bugfix
 m01 third line
 m02 new endline from stash
+m04 newline for named stash modify it again
